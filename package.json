@@ -1,0 +1,1 @@
+{"description":"One 1024x1024 PNG drawn entirely from code: a cat caught with one paw on the keyboard, the other raised in denial, gibberish filling the screen behind it.","license":"MIT","name":"cat-keyboard-20261218","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
